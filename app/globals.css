@@ -1,0 +1,43 @@
+:root {
+  --bg: #f3efe4;
+  --surface: rgba(255, 252, 245, 0.86);
+  --surface-strong: rgba(255, 249, 240, 0.96);
+  --border: rgba(98, 79, 49, 0.16);
+  --ink: #2e2417;
+  --muted: #6c5b45;
+  --person: #c96a2b;
+  --person-soft: #fff2e9;
+  --skill: #17645f;
+  --skill-soft: #eaf8f7;
+  --learning: #d8a51d;
+  --familiar: #2f6ed8;
+  --expert: #2f8b57;
+  --shadow: 0 24px 60px rgba(52, 39, 20, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(255, 214, 153, 0.55), transparent 30%),
+    radial-gradient(circle at top right, rgba(73, 184, 173, 0.28), transparent 28%),
+    linear-gradient(180deg, #faf5ea 0%, #f3efe4 58%, #ebe2d2 100%);
+  color: var(--ink);
+  font-family:
+    "IBM Plex Sans",
+    "Avenir Next",
+    sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
